@@ -1,0 +1,30 @@
+
+#include <stdio.h>
+
+int power(int num, int pow)
+{
+    int result = 1;
+
+    if (pow < 0)
+    {
+        return -1;
+    }
+
+    for (int i = 1; i <= pow; i++)
+    {
+        result = result * num;
+    }
+
+    return result;
+}
+
+int main()
+{
+    int num, pow;
+
+    scanf("%d %d", &num, &pow);
+
+    printf("%d", power(num, pow));
+
+    return 0;
+}
